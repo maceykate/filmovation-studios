@@ -1,0 +1,6 @@
+{
+  "buildCommand": "python3 -c \"import zipfile; zipfile.ZipFile('filmovation-site.zip').extractall('out')\"",
+  "outputDirectory": "out/site",
+  "installCommand": "",
+  "framework": null
+}
